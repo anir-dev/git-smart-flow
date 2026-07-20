@@ -33,7 +33,7 @@ jobs:
           # Use the default queries plus the security-extended suite for deeper coverage.
           queries: security-extended
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
